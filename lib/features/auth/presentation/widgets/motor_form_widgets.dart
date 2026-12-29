@@ -1,8 +1,8 @@
 import 'dart:ui' show PathMetric;
 
 import 'package:flutter/material.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
 
 /// Orange "scan VIN sticker" button shown inside the VIN field.
 class ScanVinButton extends StatelessWidget {

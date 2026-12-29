@@ -2,9 +2,9 @@ import 'dart:io';
 
 import 'package:dio/dio.dart';
 
-import 'package:boilerplate/core/constants/app_constants.dart';
-import 'package:boilerplate/core/error/exceptions.dart';
-import 'package:boilerplate/core/network/logging_interceptor.dart';
+import 'package:yadea_mobile/core/constants/app_constants.dart';
+import 'package:yadea_mobile/core/error/exceptions.dart';
+import 'package:yadea_mobile/core/network/logging_interceptor.dart';
 
 /// Thin, reusable wrapper around [Dio] that centralizes the base URL,
 /// timeouts, and error translation so that data sources never touch

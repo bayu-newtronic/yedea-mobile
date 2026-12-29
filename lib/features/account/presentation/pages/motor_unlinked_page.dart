@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/router/route_names.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/account/presentation/account_dummy_data.dart';
-import 'package:boilerplate/features/account/presentation/widgets/account_widgets.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_buttons.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_scaffold.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/core/router/route_names.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/account/presentation/account_dummy_data.dart';
+import 'package:yadea_mobile/features/account/presentation/widgets/account_widgets.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_buttons.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_scaffold.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
 
 /// B18 · Motor dilepas (UNLINKED). Terminal screen: no back button.
 class MotorUnlinkedPage extends StatelessWidget {

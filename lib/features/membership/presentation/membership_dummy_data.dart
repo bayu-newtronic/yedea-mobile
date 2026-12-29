@@ -1,4 +1,4 @@
-import 'package:boilerplate/features/account/presentation/account_dummy_data.dart';
+import 'package:yadea_mobile/features/account/presentation/account_dummy_data.dart';
 
 /// Membership state that drives the B1 Beranda banner/quota card and the
 /// B5 Akun member card (YADEA-21).

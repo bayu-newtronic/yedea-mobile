@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:boilerplate/core/router/app_router.dart';
-import 'package:boilerplate/features/account/presentation/pages/account_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/change_password_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/edit_profile_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/motor_detail_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/motor_unlinked_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/register_used_motor_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/unlink_motor_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/register_motor_page.dart';
-import 'package:boilerplate/features/account/presentation/pages/registered_devices_page.dart';
+import 'package:yadea_mobile/core/router/app_router.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/account_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/change_password_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/edit_profile_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/motor_detail_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/motor_unlinked_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/register_used_motor_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/unlink_motor_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/register_motor_page.dart';
+import 'package:yadea_mobile/features/account/presentation/pages/registered_devices_page.dart';
 
 void setScreen(WidgetTester tester, Size size) {
   tester.view.physicalSize = size;

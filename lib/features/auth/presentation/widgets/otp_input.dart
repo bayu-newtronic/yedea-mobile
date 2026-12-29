@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
 
 /// Six single-digit boxes. Typing moves to the next box, deleting moves back.
 /// Filled boxes get an orange border, the focused box a dark one.

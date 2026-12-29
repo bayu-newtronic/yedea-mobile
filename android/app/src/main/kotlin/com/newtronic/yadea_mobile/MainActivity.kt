@@ -1,4 +1,4 @@
-package com.newtronic.boilerplate
+package com.newtronic.yadea_mobile
 
 import io.flutter.embedding.android.FlutterActivity
 

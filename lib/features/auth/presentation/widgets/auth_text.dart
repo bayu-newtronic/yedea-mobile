@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
 
 /// One piece of an [AuthLinkText]: plain text, or a link when [onTap] is set.
 typedef AuthTextPart = ({String text, VoidCallback? onTap});

@@ -1,5 +1,5 @@
-import 'package:boilerplate/features/auth/presentation/auth_dummy_data.dart';
-import 'package:boilerplate/features/charging/presentation/charging_dummy_data.dart';
+import 'package:yadea_mobile/features/auth/presentation/auth_dummy_data.dart';
+import 'package:yadea_mobile/features/charging/presentation/charging_dummy_data.dart';
 
 /// Placeholder content for the account screens (B5–B8, B15, B20) until
 /// they're backed by the API. Profile fields are shared with the auth and

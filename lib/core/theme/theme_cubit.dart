@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:boilerplate/core/utils/preference_keys.dart';
+import 'package:yadea_mobile/core/utils/preference_keys.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Persists the user's chosen [ThemeMode] to disk via [SharedPreferences]

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/router/route_names.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_buttons.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
-import 'package:boilerplate/features/charging/presentation/charging_dummy_data.dart';
-import 'package:boilerplate/features/charging/presentation/widgets/charging_widgets.dart';
-import 'package:boilerplate/features/membership/presentation/membership_dummy_data.dart';
-import 'package:boilerplate/features/membership/presentation/widgets/membership_banner.dart';
+import 'package:yadea_mobile/core/router/route_names.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_buttons.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/features/charging/presentation/charging_dummy_data.dart';
+import 'package:yadea_mobile/features/charging/presentation/widgets/charging_widgets.dart';
+import 'package:yadea_mobile/features/membership/presentation/membership_dummy_data.dart';
+import 'package:yadea_mobile/features/membership/presentation/widgets/membership_banner.dart';
 
 /// B1 · Beranda member, plus its membership variants: B9 (H-30), B10 (H-7),
 /// B13 (EXPIRED) and B14 (SUSPENDED), picked by [status].

@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:boilerplate/core/router/app_router.dart';
-import 'package:boilerplate/features/auth/presentation/pages/forgot_password_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/forgot_password_sent_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/login_locked_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/login_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/register_motor_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/register_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/register_status_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/register_verify_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/reset_password_page.dart';
-import 'package:boilerplate/features/auth/presentation/pages/reset_password_result_pages.dart';
+import 'package:yadea_mobile/core/router/app_router.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/forgot_password_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/forgot_password_sent_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/login_locked_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/login_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/register_motor_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/register_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/register_status_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/register_verify_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/reset_password_page.dart';
+import 'package:yadea_mobile/features/auth/presentation/pages/reset_password_result_pages.dart';
 
 /// Scrolls [text] into view first: the test font is wider than the real one,
 /// so some pages are taller than the screen in tests.

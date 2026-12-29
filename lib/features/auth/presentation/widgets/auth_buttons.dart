@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
 
 /// Filled orange call-to-action. A null [onPressed] renders the grey
 /// disabled style from the mockup.

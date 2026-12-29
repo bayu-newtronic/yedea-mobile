@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/account/presentation/account_dummy_data.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
-import 'package:boilerplate/features/charging/presentation/widgets/charging_widgets.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/account/presentation/account_dummy_data.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/features/charging/presentation/widgets/charging_widgets.dart';
 
 /// Shows a snackbar confirming that an action finished.
 void showAccountMessage(BuildContext context, String message) {

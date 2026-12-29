@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/membership/presentation/membership_dummy_data.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/membership/presentation/membership_dummy_data.dart';
 
 /// Status banner at the top of B1 for every [MembershipStatus] except
 /// `active`: H-30 (B9, dismissible), H-7 (B10), EXPIRED (B13) and

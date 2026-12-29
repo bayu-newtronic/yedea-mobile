@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:boilerplate/features/onboarding/presentation/pages/welcome_page.dart';
+import 'package:yadea_mobile/features/onboarding/presentation/pages/welcome_page.dart';
 
 void main() {
   testWidgets('WelcomePage shows headline, features and both actions', (

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/router/route_names.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/account/presentation/account_dummy_data.dart';
-import 'package:boilerplate/features/account/presentation/widgets/account_widgets.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_scaffold.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
-import 'package:boilerplate/features/charging/presentation/widgets/charging_widgets.dart';
+import 'package:yadea_mobile/core/router/route_names.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/account/presentation/account_dummy_data.dart';
+import 'package:yadea_mobile/features/account/presentation/widgets/account_widgets.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_scaffold.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/features/charging/presentation/widgets/charging_widgets.dart';
 
 /// B15 · Detail motor (from B5 or the motor card on B1).
 class MotorDetailPage extends StatelessWidget {

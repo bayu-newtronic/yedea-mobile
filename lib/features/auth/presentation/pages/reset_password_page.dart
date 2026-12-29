@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/router/route_names.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/auth/presentation/auth_dummy_data.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_buttons.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_scaffold.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text_field.dart';
+import 'package:yadea_mobile/core/router/route_names.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/auth/presentation/auth_dummy_data.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_buttons.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_scaffold.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text_field.dart';
 
 /// R3 · Buat password baru (opened from the reset link).
 class ResetPasswordPage extends StatefulWidget {

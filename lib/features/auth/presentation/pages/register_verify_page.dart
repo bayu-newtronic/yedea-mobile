@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/router/route_names.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/auth/presentation/auth_dummy_data.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_buttons.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_scaffold.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_text_field.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/otp_input.dart';
+import 'package:yadea_mobile/core/router/route_names.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/auth/presentation/auth_dummy_data.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_buttons.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_scaffold.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_text_field.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/otp_input.dart';
 
 /// A3 · Verifikasi OTP email — step 2 of 3.
 class RegisterVerifyPage extends StatelessWidget {

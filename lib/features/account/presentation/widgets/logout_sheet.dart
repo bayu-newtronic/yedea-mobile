@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
-import 'package:boilerplate/features/auth/presentation/widgets/auth_buttons.dart';
-import 'package:boilerplate/features/charging/presentation/widgets/charging_widgets.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
+import 'package:yadea_mobile/features/auth/presentation/widgets/auth_buttons.dart';
+import 'package:yadea_mobile/features/charging/presentation/widgets/charging_widgets.dart';
 
 /// B8 · Konfirmasi keluar. Resolves to `true` when the user confirms,
 /// `false`/`null` when they cancel or dismiss the sheet.

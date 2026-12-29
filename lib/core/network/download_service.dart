@@ -3,8 +3,8 @@ import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:path_provider/path_provider.dart';
 
-import 'package:boilerplate/core/error/exceptions.dart';
-import 'package:boilerplate/core/network/logging_interceptor.dart';
+import 'package:yadea_mobile/core/error/exceptions.dart';
+import 'package:yadea_mobile/core/network/logging_interceptor.dart';
 
 typedef DownloadProgressCallback = void Function(int received, int total);
 

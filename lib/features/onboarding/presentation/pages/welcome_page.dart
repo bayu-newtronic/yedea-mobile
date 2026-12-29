@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/router/route_names.dart';
-import 'package:boilerplate/features/onboarding/presentation/widgets/welcome_hero.dart';
+import 'package:yadea_mobile/core/router/route_names.dart';
+import 'package:yadea_mobile/features/onboarding/presentation/widgets/welcome_hero.dart';
 
 /// A1 · Selamat datang — first screen for users who are not signed in.
 class WelcomePage extends StatelessWidget {

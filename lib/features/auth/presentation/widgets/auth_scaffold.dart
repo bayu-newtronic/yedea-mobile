@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:boilerplate/core/theme/app_colors.dart';
+import 'package:yadea_mobile/core/theme/app_colors.dart';
 
 /// Light page shell shared by the auth and charging screens. Children after
 /// the first [Spacer] are pinned to the bottom of the screen; the page scrolls

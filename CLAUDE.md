@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Toolchain
 
-Flutter is pinned to **3.27.3 via FVM** (`.fvmrc`). Always prefix `flutter`/`dart` with `fvm`. The Dart package name is `boilerplate` (imports are `package:boilerplate/...`); the app ID is `com.newtronic.boilerplate`. Only **Android and iOS** are targeted — the web/desktop platform folders were removed on purpose; don't regenerate them.
+Flutter is pinned to **3.27.3 via FVM** (`.fvmrc`). Always prefix `flutter`/`dart` with `fvm`. The Dart package name is `yadea_mobile` (imports are `package:yadea_mobile/...`); the app ID is `com.newtronic.yadea_mobile`. Only **Android and iOS** are targeted — the web/desktop platform folders were removed on purpose; don't regenerate them.
 
 `.env` (copied from `.env.example`, provides `BASE_URL`) is bundled as a Flutter asset and loaded in `main()` — the app fails to start without it.
 
@@ -45,4 +45,4 @@ Widget tests that pump `MyApp` must call `dotenv.testLoad(...)` and `SharedPrefe
 
 ## Project skills
 
-`.claude/skills/` contains `rename-flutter-project` (Dart name / app ID rename script) and `jira-implement-ticket`. The project is **not a git repository**, so destructive bulk changes can't be reverted — confirm before running them.
+`.claude/skills/` contains `rename-flutter-project` (Dart name / app ID rename script) and `jira-implement-ticket`. The project is a git repository; still confirm before destructive bulk changes.

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:boilerplate/core/router/app_router.dart';
-import 'package:boilerplate/features/charging/presentation/pages/active_session_page.dart';
-import 'package:boilerplate/features/charging/presentation/pages/home_page.dart';
-import 'package:boilerplate/features/charging/presentation/pages/manual_code_page.dart';
-import 'package:boilerplate/features/charging/presentation/pages/scan_qr_page.dart';
-import 'package:boilerplate/features/charging/presentation/pages/session_finished_page.dart';
-import 'package:boilerplate/features/charging/presentation/pages/session_history_page.dart';
-import 'package:boilerplate/features/charging/presentation/pages/start_session_page.dart';
+import 'package:yadea_mobile/core/router/app_router.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/active_session_page.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/home_page.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/manual_code_page.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/scan_qr_page.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/session_finished_page.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/session_history_page.dart';
+import 'package:yadea_mobile/features/charging/presentation/pages/start_session_page.dart';
 
 void setScreen(WidgetTester tester, Size size) {
   tester.view.physicalSize = size;

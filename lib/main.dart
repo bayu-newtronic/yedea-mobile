@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import 'package:boilerplate/core/network/api_client.dart';
-import 'package:boilerplate/core/network/download_service.dart';
-import 'package:boilerplate/core/router/app_router.dart';
-import 'package:boilerplate/core/theme/app_theme.dart';
-import 'package:boilerplate/core/theme/theme_cubit.dart';
+import 'package:yadea_mobile/core/network/api_client.dart';
+import 'package:yadea_mobile/core/network/download_service.dart';
+import 'package:yadea_mobile/core/router/app_router.dart';
+import 'package:yadea_mobile/core/theme/app_theme.dart';
+import 'package:yadea_mobile/core/theme/theme_cubit.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<void> main() async {
